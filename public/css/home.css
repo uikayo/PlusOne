@@ -1,0 +1,105 @@
+
+body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #F1CEE2, #F2E0C8);
+    }
+    
+    .header {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+    
+    .header .logo img{
+      width: 100px;
+  padding: 15px;
+}
+
+.nav-buttons button{
+  display: flex-inline;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+     position: relative;
+}
+
+/* .btn-white {
+  padding: 10px 25px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-family: sans-serif;
+  border-radius: 40px;
+  transition: 0.3s;
+  } */
+  
+  .btn-contact {
+    margin-right: 50px;
+    border-radius: 30px;
+    padding: 18px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+  }
+
+.btn-signup {
+  background: #f96d80;
+  color: white;
+  border-radius: 30px ;
+  margin-right: -15px;
+   padding: 18px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    z-index: 1; 
+}
+
+.btn-signup:hover {
+transform: scale(1.05);
+}
+.btn-contact:hover {
+transform: scale(1.05);
+}
+
+
+.btn-login {
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+   padding: 18px;
+   padding-left: 40px; /* Increase left padding to make the login button longer */
+  margin-left: -15px;
+   z-index: 0; 
+}
+
+.hero {
+  height: 75vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  top:-50px;
+  align-items: center;
+    }
+    
+    .hero h1 {
+      font-weight: 100;
+      font-size: 50px;
+      margin-bottom: 1rem;
+      color: #222;
+    }
+    
+    .hero .cta-button {
+      background: linear-gradient(to right, #FF6666, #C355FF);
+      color: white;
+      padding: 0.75rem 2rem;
+      border-radius: 15px;
+      font-weight: light;
+      font-size: 35px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .hero .cta-button:hover {
+      transform: scale(1.05);
+    }
